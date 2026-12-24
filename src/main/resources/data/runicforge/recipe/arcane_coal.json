@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " L ",
+    "LCL",
+    " A "
+  ],
+  "key": {
+    "L": "minecraft:lapis_lazuli",
+    "C": "minecraft:coal",
+    "A": "minecraft:amethyst_shard"
+  },
+  "result": {
+    "id": "runicforge:arcane_coal",
+    "count": 2
+  }
+}

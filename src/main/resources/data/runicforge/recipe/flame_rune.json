@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " B ",
+    "BRB",
+    " M "
+  ],
+  "key": {
+    "B": "minecraft:blaze_powder",
+    "R": "runicforge:blank_rune",
+    "M": "minecraft:magma_cream"
+  },
+  "result": {
+    "id": "runicforge:flame_rune",
+    "count": 1
+  }
+}

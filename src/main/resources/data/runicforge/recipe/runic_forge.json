@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " A ",
+    "IBI",
+    "OOO"
+  ],
+  "key": {
+    "A": "minecraft:amethyst_shard",
+    "I": "minecraft:iron_block",
+    "B": "minecraft:blaze_rod",
+    "O": "minecraft:obsidian"
+  },
+  "result": {
+    "id": "runicforge:runic_forge",
+    "count": 1
+  }
+}

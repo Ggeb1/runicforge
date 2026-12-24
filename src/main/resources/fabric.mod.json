@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "runicforge",
+  "version": "${version}",
+  "name": "Runic Forge",
+  "description": "Магическая руническая кузня и 3 новых данжа с редкими рунами для Minecraft 1.21.6 (Fabric).",
+  "authors": [
+    "RunicForge"
+  ],
+  "license": "MIT",
+  "icon": "assets/runicforge/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.runicforge.RunicForgeMod"
+    ],
+    "client": [
+      "com.runicforge.RunicForgeClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.14",
+    "minecraft": "~1.21.6",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
