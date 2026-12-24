@@ -1,0 +1,25 @@
+steps:
+  - name: Checkout repository
+    uses: actions/checkout@v4
+
+  - name: Set up Java 21
+    uses: actions/setup-java@v4
+    with:
+      java-version: '21'
+      distribution: 'temurin'
+
+  - name: Set up Gradle 8.12.1
+    uses: gradle/actions/setup-gradle@v4
+    with:
+      gradle-version: '8.12.1'
+
+  - name: Build Fabric mod JAR
+    run: gradle build --no-daemon
+
+  - name: Upload built mod JAR
+    uses: actions/upload-artifact@v4
+    with:
+      name: runicforge-1.21.6-fabric-jar
+      path: |
+        build/libs/*.jar
+        !build/libs/*-sources.jar
