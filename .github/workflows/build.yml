@@ -30,6 +30,4 @@ jobs:
       uses: actions/upload-artifact@v4
       with:
         name: runicforge-1.21.6-fabric-jar
-        path: |
-          build/libs/*.jar
-        !build/libs/*-sources.jar
+        path: build/libs/*.jar
